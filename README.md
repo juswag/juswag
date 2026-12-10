@@ -1,3 +1,3 @@
 # hi, im justin!
 
-i like software development (applied ai, and getting into systems)
+i like software development (backend/ai infra)
