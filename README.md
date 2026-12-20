@@ -6,5 +6,5 @@
 ### Contacts
 
 * https://www.linkedin.com/in/juswag/
-* wangjpersonal@gmail.com
+* juw106@ucsd.edu
 
