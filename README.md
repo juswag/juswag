@@ -5,6 +5,6 @@
 
 ### Contacts
 
-* https://www.linkedin.com/in/juswag/
+* [linkedin](https://www.linkedin.com/in/juswag/)
 * juw106@ucsd.edu
 
